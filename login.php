@@ -1,4 +1,20 @@
+<?php
+require_once 'init.php';
 
+if ($_SERVER["REQUEST_METHOD"] === 'POST') {
+
+$ids = array_column($login, 'id');
+$novoId = $ids ? max($ids) +1: 1;
+
+$login[] = [
+    'id'=> $novoId,
+    'email'=> $_POST['email'],
+    'senha'=> $_POST['senha'],
+];
+
+}
+print_r($login);
+?>
 
 <!DOCTYPE html>
 <html lang="pt-br">
@@ -10,7 +26,7 @@
 </head>
 <body>
     
-    <?php require 'partials/header.php'; ?>
+    <?php require 'partials/headerlogin.php'; ?>
 
 <div class="container">
 
@@ -20,11 +36,11 @@
     </div>
 
     <div class="right">
-        <form class="login-box">
+        <form class="login-box" method="POST">
             <h2>Login</h2>
 
-            <input type="email" placeholder="Email" required>
-            <input type="password" placeholder="Senha" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="senha" placeholder="Senha" required>
 
             <button type="submit">Entrar</button>
 

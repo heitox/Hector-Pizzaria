@@ -12,7 +12,7 @@
             </nav>
 
             <div class="icons">
-                <a href="cardapio.php"><img width="30" height="30" src="https://img.icons8.com/ios-filled/50/ffffff/menu--v6.png" alt="menu--v6"/>
+                <a href="cadastro-produto.php"><img width="30" height="30" src="https://img.icons8.com/ios-filled/50/ffffff/menu--v6.png" alt="menu--v6"/>
                 </a>
                 <a href="login.php"><img width="30" height="30" src="https://img.icons8.com/ios-glyphs/50/ffffff/user--v1.png" alt="user--v1"/>
                 </a>    

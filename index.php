@@ -1,5 +1,14 @@
 <?php
-include 'data.php';
+include 'init.php';
+
+
+// print'<pre>';
+// print_r($categorias);
+// print_r($$_SESSION['produtos']);
+// print'<pre>';
+
+
+
 ?>
 
 <!DOCTYPE html>
@@ -91,38 +100,22 @@ include 'data.php';
                 <a href="#" class="btn">Adicione ao Carrinho</a>
             </div>
 
+            <?php
+            foreach($$_SESSION['produtos'] as $produto) {
+                print '<article class="card">
+                    <img class="card_img" src="'.$produto['imagem'].'"alt="">
+                    <div class="card__body">
+                        <h3>'.$produto['nome'].'</h3>
+                        <p class="card__categoria">'.$produto['categoria'].'</p>
+                        <p class="card__preco">'.$produto['preco'].'</p>
+                        <a href="produto-detalhe.php">Ver detalhes</a>
+                        </div>
+                        </article>';
+            }
+            ?>
         </div>
     </section>
-    <footer class="footer" id="avalie">
-        <div class="footer-container">
-            <h2>Avalie nosso site</h2>
-
-            <p>Nos conte como foi sua experiencia com a gente</p>
-
-            <form class="form-avaliacao" action="processa-contato.php" method="get">
-
-                <input type="text" placeholder="Seu nome" name="nome" required>
-
-                <input type="email" placeholder="Seu email" name="email" required>
-
-                <select required name="avaliacao" >
-                    <option value="">Nota do site</option>
-                    <option>⭐1 - Muito ruim</option>
-                    <option>⭐⭐2 - Ruim</option>
-                    <option>⭐⭐⭐3 - Médio</option>
-                    <option>⭐⭐⭐⭐4 - Bom</option>
-                    <option>⭐⭐⭐⭐⭐5 - Excelente</option>
-                </select>
-
-                <textarea placeholder="Deixe seu comentario" name="mensagem" rows="4"></textarea>
-
-                <button type="submit">Enviar Avaliação</button>
-            </form>
-            
-            <p class="copy">© 2026 Hector Pizzaria</p>
-        </div>
-        
-    </footer>
+    <?php require 'partials/footer.php'; ?>
 </body>
 
 </html>
