@@ -1,0 +1,2 @@
+<?php 
+$nomeLoja = "Pizzaria imunda";
