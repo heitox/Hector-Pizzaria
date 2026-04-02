@@ -10,7 +10,7 @@ $categorias = [
 $produtos_bases =[
     [
         'id'=> 1,
-        'nome'=> "pizza pepperoni",
+        'nome'=> "Pizza | Pepperoni",
         'categoria'=> 'tradicional',
         'preco'=> 49,99,
         'descricao curta'=> 'bom e picante',
@@ -19,7 +19,7 @@ $produtos_bases =[
     ],
     [
         'id'=> 2,
-        'nome'=> "pizza calabresa especial",
+        'nome'=> "Pizza | Calabresa Especial",
         'categoria'=> 'especial',
         'preco'=> 39,90,
         'descricao curta'=> 'mistura de sabores com o gosto classico de calabresa',
@@ -28,7 +28,7 @@ $produtos_bases =[
     ],
     [
         'id'=> 3,
-        'nome'=> "pizza 4 queijos cremosa",
+        'nome'=> "Pizza | 4 Queijos Cremosa",
         'categoria'=> 'suprema',
         'preco'=> 41,90,
         'descricao curta'=> 'junção de queijos q derrete na boca',

@@ -1,7 +1,7 @@
 
 <header class="header">
         <section>
-            <a href="#" class="logo">
+            <a href="index.php" class="logo">
                 <img src="img/logo2.png" alt="logo">
             </a>
 

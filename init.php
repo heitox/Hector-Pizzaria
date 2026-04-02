@@ -11,3 +11,5 @@ if(!isset($_SESSION['produtos'])) {
 if(!isset($_SESSION['login'])) {
     $_SESSION['login'] = $login;
 }
+
+session_destroy();
